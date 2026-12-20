@@ -19,6 +19,8 @@ Live app: https://hariharan-1828.github.io/binge-bite/src/index.html
 
 ## How it uses AWS
 
+This is the design in `template.yaml` and `src/`. See "What is not real yet" for what has run so far.
+
 ```
 Phone --> API Gateway --> Lambda --> DynamoDB (plans, movie clock, orders, taste)
                             |
@@ -39,7 +41,7 @@ Phone --> API Gateway --> Lambda --> DynamoDB (plans, movie clock, orders, taste
 
 **Where rules are used, and why.** The AI chooses the feelings and the food. Plain code in `src/planner.py` does two things only: it works out the order times, and it removes any dish that breaks the Veg or Jain choice. A family's food rule should not depend on an AI being right.
 
-**If something fails, the movie night goes on.** If the AI agent, AWS or the network does not answer, the app carries on with sample data. The screen says "Sample plan" (or "Built-in plan" for our three stored movies), so it never pretends that AI made it.
+**If something fails, the movie night goes on.** If the AI agent, AWS or the network does not answer, the app carries on with sample data. The screen says "Sample plan" (or "Built-in plan" for our eight stored movies), so it never pretends that AI made it.
 
 ## Run it on a laptop
 
@@ -49,7 +51,7 @@ You need Python 3.10 or newer.
 python local.py
 ```
 
-Open http://localhost:8000. Three built-in movies work with no account and no internet (the temperature needs internet).
+Open http://localhost:8000. Eight built-in movies work with no account and no internet (the temperature needs internet).
 
 To plan other movies, turn on the agent:
 
@@ -88,6 +90,8 @@ python -m pytest
 
 ## What is not real yet
 
+- The public demo runs on GitHub Pages with built-in and sample plans. The AWS template is written and validated, but not deployed yet, because our new AWS account is still being verified.
+- The agent is tested with a stand-in model. It has not been confirmed with a live Bedrock model yet.
 - Orders are practice orders. A real food service plugs into `src/orders.py`.
 - Scene times are estimates. Use the -1 min and +1 min buttons to match your screen.
 - The agent can be wrong about a film. It works best for films with a Wikipedia story section.
@@ -97,4 +101,4 @@ python -m pytest
 
 ## Credits
 
-Film stories from [Wikipedia](https://en.wikipedia.org/) (CC BY-SA). Weather from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). Fonts: Rozha One and Mukta (SIL Open Font License). Illustrations were drawn for this project. "The Last Blanket" is our own short story.
+Film stories from [Wikipedia](https://en.wikipedia.org/) (CC BY-SA). Weather from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). Fonts: Rozha One and Mukta (SIL Open Font License). All pictures are original illustrations made for this project. They are not official film artwork. "The Last Blanket" is our own short story.
