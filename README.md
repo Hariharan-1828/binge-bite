@@ -4,8 +4,7 @@
 
 It is a cold night. The whole family is under one rajai (quilt), and nobody wants to get up and miss a scene. Type the movie's name. An AI agent reads the film's story, feels its way through each scene, and suggests food that fits the emotion, the weather and your family. It asks you to order 35 minutes early, so the food arrives with the scene.
 
-Live app: ADD YOUR LINK
-Demo video: ADD YOUR LINK
+Live app: https://hariharan-1828.github.io/binge-bite/src/index.html
 
 ## What it does
 
