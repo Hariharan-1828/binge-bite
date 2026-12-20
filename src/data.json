@@ -1,0 +1,398 @@
+{
+ "diet_rank": {
+  "any": 0,
+  "veg": 1,
+  "jain": 2
+ },
+ "snacks": {
+  "chai": {
+   "name": "Adrak chai",
+   "icon": "i-chai",
+   "diet": "veg",
+   "moods": [
+    "romantic",
+    "tense",
+    "joyful"
+   ],
+   "min": -50,
+   "max": 24
+  },
+  "elaichi": {
+   "name": "Elaichi chai",
+   "icon": "i-chai",
+   "diet": "jain",
+   "moods": [
+    "romantic",
+    "joyful",
+    "tense"
+   ],
+   "min": -50,
+   "max": 24
+  },
+  "choco": {
+   "name": "Hot chocolate",
+   "icon": "i-mug",
+   "diet": "jain",
+   "moods": [
+    "sad",
+    "joyful"
+   ],
+   "min": -50,
+   "max": 24
+  },
+  "chicken": {
+   "name": "Chicken soup",
+   "icon": "i-bowl",
+   "diet": "any",
+   "moods": [
+    "sad",
+    "scary"
+   ],
+   "min": -50,
+   "max": 18
+  },
+  "soup": {
+   "name": "Tomato soup",
+   "icon": "i-bowl",
+   "diet": "veg",
+   "moods": [
+    "scary",
+    "tense",
+    "sad"
+   ],
+   "min": -50,
+   "max": 24
+  },
+  "pakora": {
+   "name": "Hot pakoras",
+   "icon": "i-plate",
+   "diet": "veg",
+   "moods": [
+    "funny",
+    "tense"
+   ],
+   "min": -50,
+   "max": 24
+  },
+  "popcorn": {
+   "name": "Popcorn",
+   "icon": "i-corn",
+   "diet": "jain",
+   "moods": [
+    "scary",
+    "tense",
+    "funny"
+   ],
+   "min": -50,
+   "max": 60
+  },
+  "jamun": {
+   "name": "Warm gulab jamun",
+   "icon": "i-bowl",
+   "diet": "jain",
+   "moods": [
+    "joyful",
+    "romantic",
+    "funny"
+   ],
+   "min": -50,
+   "max": 24
+  },
+  "cake": {
+   "name": "Plum cake",
+   "icon": "i-cake",
+   "diet": "any",
+   "moods": [
+    "joyful",
+    "funny"
+   ],
+   "min": -50,
+   "max": 60
+  },
+  "coffee": {
+   "name": "Cold coffee",
+   "icon": "i-mug",
+   "diet": "jain",
+   "moods": [
+    "sad",
+    "romantic",
+    "tense"
+   ],
+   "min": 25,
+   "max": 60
+  },
+  "halwa": {
+   "name": "Gajar ka halwa",
+   "icon": "i-halwa",
+   "diet": "veg",
+   "moods": [
+    "sad",
+    "romantic",
+    "joyful"
+   ],
+   "min": -50,
+   "max": 24
+  },
+  "nuts": {
+   "name": "Hot moongphali",
+   "icon": "i-nut",
+   "diet": "veg",
+   "moods": [
+    "tense",
+    "scary",
+    "funny"
+   ],
+   "min": -50,
+   "max": 24
+  },
+  "kulfi": {
+   "name": "Kulfi",
+   "icon": "i-kulfi",
+   "diet": "jain",
+   "moods": [
+    "joyful",
+    "funny",
+    "romantic",
+    "sad"
+   ],
+   "min": 25,
+   "max": 60
+  }
+ },
+ "movies": {
+  "home alone": {
+   "title": "Home Alone",
+   "len": 103,
+   "lead": 35,
+   "beats": [
+    [
+     3,
+     "funny",
+     4
+    ],
+    [
+     14,
+     "funny",
+     6,
+     "the family rush"
+    ],
+    [
+     31,
+     "scary",
+     6,
+     "a strange neighbour"
+    ],
+    [
+     45,
+     "funny",
+     8,
+     "a boy running his own house",
+     1
+    ],
+    [
+     58,
+     "tense",
+     5
+    ],
+    [
+     70,
+     "sad",
+     8,
+     "a quiet talk in the church",
+     1
+    ],
+    [
+     84,
+     "funny",
+     10,
+     "the traps begin",
+     1
+    ],
+    [
+     92,
+     "tense",
+     7
+    ],
+    [
+     98,
+     "joyful",
+     9,
+     "Christmas morning",
+     1
+    ]
+   ]
+  },
+  "3 idiots": {
+   "title": "3 Idiots",
+   "len": 170,
+   "lead": 35,
+   "beats": [
+    [
+     6,
+     "funny",
+     6
+    ],
+    [
+     24,
+     "tense",
+     5
+    ],
+    [
+     46,
+     "sad",
+     8,
+     "a hard day at college",
+     1
+    ],
+    [
+     68,
+     "funny",
+     10,
+     "a speech goes very wrong",
+     1
+    ],
+    [
+     90,
+     "romantic",
+     6
+    ],
+    [
+     112,
+     "sad",
+     9,
+     "friends at a hospital bed",
+     1
+    ],
+    [
+     138,
+     "tense",
+     8,
+     "a stormy night"
+    ],
+    [
+     160,
+     "joyful",
+     10,
+     "old friends meet",
+     1
+    ]
+   ]
+  },
+  "the last blanket": {
+   "title": "The Last Blanket",
+   "len": 3,
+   "lead": 0.5,
+   "beats": [
+    [
+     0.2,
+     "funny",
+     4
+    ],
+    [
+     0.8,
+     "funny",
+     9,
+     "a fight over the rajai",
+     1
+    ],
+    [
+     1.3,
+     "scary",
+     5
+    ],
+    [
+     1.8,
+     "sad",
+     9,
+     "someone is left in the cold",
+     1
+    ],
+    [
+     2.7,
+     "joyful",
+     10,
+     "everyone fits",
+     1
+    ]
+   ],
+   "story": "A three-minute short film about one family and one rajai on a freezing night. 0:00 The power goes out and Mum, Dadi and little Golu all run for the same rajai. 0:12 Small jokes as everyone pushes for space. 0:48 A full tug-of-war breaks out over the rajai and Dadi cheats by tickling. 1:18 The lights are still out and a strange sound comes from the balcony; everyone freezes. 1:48 Golu looks outside and sees the night watchman shivering alone in the fog. Nobody laughs any more. 2:42 They bring him in, unfold the rajai fully, and find that it was always big enough for everyone."
+  }
+ },
+ "why": {
+  "funny": "Crunchy and easy to share while you laugh.",
+  "scary": "Something to hold on to when you jump.",
+  "sad": "Warm and soft, for a heavy heart.",
+  "romantic": "Sweet and slow, best shared by two.",
+  "tense": "Keeps nervous hands busy.",
+  "joyful": "A happy treat for a happy moment."
+ },
+ "sample": {
+  "len": 120,
+  "lead": 35,
+  "beats": [
+   [
+    6,
+    "joyful",
+    4,
+    "",
+    0
+   ],
+   [
+    18,
+    "funny",
+    6,
+    "",
+    0
+   ],
+   [
+    34,
+    "funny",
+    8,
+    "a big laugh",
+    1
+   ],
+   [
+    48,
+    "romantic",
+    6,
+    "",
+    0
+   ],
+   [
+    62,
+    "tense",
+    8,
+    "things get serious",
+    1
+   ],
+   [
+    76,
+    "scary",
+    6,
+    "",
+    0
+   ],
+   [
+    90,
+    "sad",
+    9,
+    "the saddest moment",
+    1
+   ],
+   [
+    104,
+    "tense",
+    7,
+    "",
+    0
+   ],
+   [
+    114,
+    "joyful",
+    10,
+    "the happy ending",
+    1
+   ]
+  ]
+ }
+}
